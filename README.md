@@ -1,44 +1,51 @@
 <img width="100%" src="./WhatsApp Image 2026-04-28 at 6.22.11 PM.jpeg" />
 
-<h1 align="center">Thaue Kleber de Oliveira</h1>
+<h1 align="center">Thauê Kleber de Oliveira</h1>
 
 <p align="center">
-  Systems Analyst and Developer • Fullstack Developer
+Systems Implementation & Support • CRM & Automation • Web Development
 </p>
 
 <p align="center">
-  🇧🇷 Brazil • 19 years old • Self-taught developer
+🇧🇷 Joinville, Brazil • Systems Analysis and Development Technician (SENAI/SC)
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm Thaue Kleber de Oliveira, a 19-year-old developer from Brazil, passionate about systems and software development.
+I'm Thauê, a systems technician with a hands-on profile, focused on troubleshooting and solving problems.
 
-- 🔭 Working as a **Systems Implementation Technician**  
-- 📚 Learning **English**  
-- 📚 Studying **Fullstack Development**
+I started in automotive electrical repair, then moved to systems implementation: I onboarded 10+ clients on GoHighLevel, setting up CRM pipelines, automations, webhooks and WhatsApp Business API integrations, and supported the client base.
 
-I have experience with Front-end, Back-end, and general software development, with a strong self-taught background.
+- 🎓 Technician in **Systems Analysis and Development** – SENAI/SC (completed in 2025)
+- 💼 Experience with **systems implementation, customer support and sales**
+- 🌎 Languages: **Portuguese** (native) • **English** (basic – A2)
+- 🚀 Open to new opportunities – available immediately
 
-Outside of technology, I enjoy cars, gaming, and everything related to computing. I'm always working and studying whenever I can to improve my skills.
+Outside of technology, I enjoy cars and everything related to computing. I learn fast and adapt easily to new tools.
 
 ---
 
 ## ⚙️ Skills
 
+**Solid base:** HTML, CSS and JavaScript • Programming logic
+
+**Have worked with:** Python, Java, C++, MySQL and Docker
+
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,java,js,html,css,py,mysql,docker" />
+<img src="https://skillicons.dev/icons?i=html,css,js,py,java,cpp,mysql,docker" />
 </p>
+
+**Systems & automation:** GoHighLevel (CRM) • Automations • Webhooks • API integrations • WhatsApp Business API (Meta) • Omie (ERP)
 
 ---
 
 ## 🛠️ Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker" />
-  <img src="https://cdn.simpleicons.org/confluence/172B4D" height="48"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,docker" />
+<img src="https://cdn.simpleicons.org/confluence/172B4D" height="48"/>
 </p>
 
 ---
@@ -46,11 +53,15 @@ Outside of technology, I enjoy cars, gaming, and everything related to computing
 ## 📫 Contact
 
 <p align="center">
-  <a href="https://github.com/thauezera">
-    <img src="https://img.shields.io/badge/GitHub-thauezera-181717?style=for-the-badge&logo=github"/>
-  </a>
-  
-  <a href="https://instagram.com/thauekleber">
-    <img src="https://img.shields.io/badge/Instagram-@thauekleber-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-  </a>
+<a href="https://www.linkedin.com/in/thau%C3%AA-kleber-de-oliveira-84b76a321/">
+<img src="https://img.shields.io/badge/LinkedIn-Thauê_Oliveira-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:thauekleber@gmail.com">
+<img src="https://img.shields.io/badge/Email-thauekleber@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://instagram.com/thauekleber">
+<img src="https://img.shields.io/badge/Instagram-@thauekleber-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
 </p>

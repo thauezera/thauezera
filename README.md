@@ -53,7 +53,7 @@ Outside of technology, I enjoy cars and everything related to computing. I learn
 ## 📫 Contact
 
 <p align="center">
-<a href="https://www.linkedin.com/in/thau%C3%AA-kleber-de-oliveira-84b76a321/">
+<a href="https://www.linkedin.com/in/thaue-oliveira/">
 <img src="https://img.shields.io/badge/LinkedIn-Thauê_Oliveira-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
